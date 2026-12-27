@@ -2,7 +2,7 @@ import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { FaArrowRight } from "react-icons/fa";
 import mediImg from "../assets/medi.png";
-import algoImg from "../assets/algo.png";
+import try2understandImg from "../assets/try2understand.png";
 import clgImg from "../assets/clg.png";
 
 const projects = [
@@ -17,12 +17,12 @@ const projects = [
   },
   {
     id: 102,
-    title: "Algo Mastery — From Beginner to Problem Solver",
+    title: "Try2Understand — Master DSA, Dev & Tech Interview Prep",
     category: "Fullstack Web",
-    description: "Developing a comprehensive coding interview preparation platform utilizing the MERN stack to facilitate structured algorithmic learning. Building robust REST APIs with Express.js to manage user profiles, coding roadmaps, and LeetCode progress tracking within MongoDB.",
-    image: algoImg,
+    description: "Built an all-in-one software engineering interview preparation platform featuring a 100-day DSA coding challenge, full-stack development and core CS roadmaps, SQL and aptitude practice tracks, progressive hints, and an ATS resume scoring engine.",
+    image: try2understandImg,
     github: "https://github.com/subrata-code/AlgoMaster",
-    live: "https://algo-master-eight.vercel.app/",
+    live: "https://try2understand.vercel.app/",
   },
   {
     id: 103,
