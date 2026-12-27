@@ -102,11 +102,11 @@ const TeachingSection = () => {
                 My Engineering Approach
               </h3>
               <p className="text-lg leading-relaxed text-gray-700 dark:text-gray-300">
-                As a final-year Computer Science student, I believe in learning by building real software.
-                My approach to software engineering combines strong core fundamentals in Data Structures & Algorithms with practical development experience.
+                As a Full-Stack & Java Developer, I believe in engineering reliable solutions by building real-world software.
+                My approach to software engineering combines strong core fundamentals in Data Structures & Algorithms with practical client project experience.
               </p>
               <p className="text-lg leading-relaxed text-gray-700 dark:text-gray-300 mt-2">
-                From building full-stack web applications with React, Node.js, and MongoDB to engineering interactive 3D web experiences using Three.js and React Three Fiber,
+                From developing backend systems with Java and full-stack web applications using React, Node.js, and MongoDB to engineering interactive 3D web experiences with Three.js and React Three Fiber,
                 I focus on creating scalable, clean, and reliable software.
               </p>
             </motion.div>

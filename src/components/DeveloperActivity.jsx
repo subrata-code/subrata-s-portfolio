@@ -14,7 +14,7 @@ const INITIAL_STATS = {
     publicRepos: 50,
     followers: 5,
     following: 6,
-    bio: "Final-Year CSE Student | Full-Stack & 3D Web Developer",
+    bio: "Full-Stack & Java Developer | 3D Web & MERN Stack",
     profileUrl: "https://github.com/subrata-code"
   },
   leetcode: {

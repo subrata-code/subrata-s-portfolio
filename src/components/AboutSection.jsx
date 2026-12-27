@@ -61,7 +61,7 @@ const AboutSection = () => {
             viewport={{ once: true }}
           >
             <h2 className="text-3xl md:text-4xl font-bold text-gray-800 dark:text-white mb-3">
-              About Me | Full-Stack & Freelance Developer
+              About Me | Full-Stack & Java Developer
             </h2>
             <div className="w-16 h-1 bg-gradient-to-r from-indigo-500 to-blue-500 rounded-full mx-auto mb-4" />
             <p className="text-gray-600 dark:text-gray-400 max-w-2xl mx-auto">
@@ -91,7 +91,7 @@ const AboutSection = () => {
                   {profileData.name}
                 </h4>
                 <p className="text-gray-500 dark:text-gray-400 text-xs">
-                  Full-Stack Developer & Freelancer
+                  Full-Stack & Java Developer
                 </p>
               </div>
             </motion.div>
@@ -121,7 +121,7 @@ const AboutSection = () => {
                     {profileData.name}
                   </h4>
                   <p className="text-gray-500 dark:text-gray-400 text-sm">
-                    Full-Stack Developer & Freelancer
+                    Full-Stack & Java Developer
                   </p>
                 </div>
               </motion.div>
@@ -139,10 +139,10 @@ const AboutSection = () => {
             >
               <motion.div variants={fadeInUp}>
                 <h3 className="text-3xl font-bold text-gray-800 dark:text-white mb-4">
-                  {profileData.name} — Full-Stack Software Developer
+                  {profileData.name} — Full-Stack & Java Developer
                 </h3>
                 <p className="text-lg text-gray-700 dark:text-gray-300 leading-relaxed">
-                  Subrata Bag is a full-stack software developer and final-year B.Tech Computer Science & Engineering student at Calcutta Institute of Technology (affiliated with MAKAUT). With extensive hands-on experience building modern, responsive web applications and interactive 3D digital experiences, he delivers end-to-end software solutions for clients and teams worldwide. His core technical stack spans <strong>React, Next.js, JavaScript, Node.js, Express.js, and MongoDB</strong>, complemented by advanced browser-based 3D graphics using <strong>Three.js and React Three Fiber</strong>. Combining strong computer science fundamentals, Data Structures & Algorithms, and clean code principles, Subrata builds scalable, production-grade applications that deliver intuitive, high-performance user experiences.
+                  Subrata Bag is a Full-Stack & Java Developer with hands-on industry experience delivering scalable web applications, client solutions, and interactive 3D digital experiences for teams and businesses. His core technical stack spans <strong>Java, React, Next.js, JavaScript, Node.js, Express.js, and MongoDB</strong>, complemented by browser-based 3D graphics using <strong>Three.js and React Three Fiber</strong>. Combining strong computer science fundamentals, Data Structures & Algorithms, and clean code principles, Subrata builds reliable, production-grade applications that deliver intuitive, high-performance user experiences.
                 </p>
               </motion.div>
 
@@ -157,7 +157,7 @@ const AboutSection = () => {
                 {[
                   { icon: <GraduationCap className="w-6 h-6 text-indigo-600 dark:text-indigo-400" />, text: profileData.education[0].degree, label: "Education" },
                   { icon: <Calendar className="w-6 h-6 text-indigo-600 dark:text-indigo-400" />, text: "Calcutta Institute of Technology (MAKAUT)", label: "Institution" },
-                  { icon: <Briefcase className="w-6 h-6 text-indigo-600 dark:text-indigo-400" />, text: "Three.js / React Three Fiber Developer & Freelancer", label: "Professional Focus" },
+                  { icon: <Briefcase className="w-6 h-6 text-indigo-600 dark:text-indigo-400" />, text: "Full-Stack & Java Developer | Three.js", label: "Professional Focus" },
                   { icon: <FileText className="w-6 h-6 text-indigo-600 dark:text-indigo-400" />, text: "Available for Remote & Freelance Contracts", label: "Work Availability" },
                 ].map((item, index) => (
                   <CredentialItem key={index} {...item} />
@@ -165,25 +165,30 @@ const AboutSection = () => {
               </motion.div>
 
               {/* Experience Section */}
-              <motion.div
-                variants={fadeInUp}
-                className="bg-white dark:bg-gray-800 p-6 rounded-xl shadow-md border border-gray-100 dark:border-gray-700 space-y-3"
-              >
-                <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-1">
-                  <div>
-                    <h4 className="text-xl font-bold text-gray-800 dark:text-white">Azmth Labs Pvt. Ltd.</h4>
-                    <p className="text-indigo-600 dark:text-indigo-400 font-medium text-sm">Three.js / React Three Fiber Developer</p>
-                  </div>
-                  <span className="text-xs px-3 py-1 bg-indigo-50 dark:bg-indigo-950 text-indigo-700 dark:text-indigo-300 font-semibold rounded-full w-fit border border-indigo-100 dark:border-indigo-800">
-                    Work Experience
-                  </span>
-                </div>
-                <ul className="space-y-2 text-gray-600 dark:text-gray-400 text-sm list-disc pl-5">
-                  {profileData.workHistory[0].bullets.map((bullet, idx) => (
-                    <li key={idx}>{bullet}</li>
-                  ))}
-                </ul>
-              </motion.div>
+              <div className="space-y-4">
+                {profileData.workHistory.map((job, jobIndex) => (
+                  <motion.div
+                    key={jobIndex}
+                    variants={fadeInUp}
+                    className="bg-white dark:bg-gray-800 p-6 rounded-xl shadow-md border border-gray-100 dark:border-gray-700 space-y-3"
+                  >
+                    <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-1">
+                      <div>
+                        <h4 className="text-xl font-bold text-gray-800 dark:text-white">{job.company}</h4>
+                        <p className="text-indigo-600 dark:text-indigo-400 font-medium text-sm">{job.role}</p>
+                      </div>
+                      <span className="text-xs px-3 py-1 bg-indigo-50 dark:bg-indigo-950 text-indigo-700 dark:text-indigo-300 font-semibold rounded-full w-fit border border-indigo-100 dark:border-indigo-800">
+                        {job.period || "Work Experience"}
+                      </span>
+                    </div>
+                    <ul className="space-y-2 text-gray-600 dark:text-gray-400 text-sm list-disc pl-5">
+                      {job.bullets.map((bullet, idx) => (
+                        <li key={idx}>{bullet}</li>
+                      ))}
+                    </ul>
+                  </motion.div>
+                ))}
+              </div>
 
               {/* Contact Information */}
               <motion.div className="space-y-3" variants={fadeInUp}>

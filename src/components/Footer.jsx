@@ -42,10 +42,10 @@ export default function Footer() {
                 <a href="/">{profileData.name}</a>
               </h2>
               <p className="text-xs uppercase tracking-wider font-semibold text-indigo-600 dark:text-teal-400">
-                Full-Stack Software Developer & Freelance Web Engineer
+                Full-Stack & Java Developer
               </p>
               <p className="text-gray-600 dark:text-gray-400 text-sm leading-relaxed max-w-sm">
-                Engineering high-performance web applications, scalable MERN architectures, and interactive 3D web experiences with React, Node.js, and Three.js. Available for remote freelance contracts and engineering roles worldwide.
+                Engineering high-performance web applications, Java backend solutions, scalable MERN architectures, and interactive 3D web experiences. Available for remote freelance contracts and engineering roles worldwide.
               </p>
               <div className="pt-2 flex items-center gap-2 text-sm text-gray-500 dark:text-gray-400">
                 <span>Built with</span>
@@ -125,10 +125,10 @@ export default function Footer() {
           {/* Footer Bottom */}
           <div className="mt-16 pt-8 border-t border-gray-200 dark:border-gray-800 flex flex-col md:flex-row items-center justify-between gap-4">
             <p className="text-center text-gray-500 dark:text-gray-500 text-sm tracking-wide">
-              &copy; {new Date().getFullYear()} Subrata Bag. Full-Stack & Freelance Software Developer. All rights reserved.
+              &copy; {new Date().getFullYear()} Subrata Bag. Full-Stack & Java Developer. All rights reserved.
             </p>
             <p className="text-center text-xs text-gray-400 dark:text-gray-500">
-              React • Next.js • Three.js • Node.js • MERN Stack
+              Java • React • Next.js • Node.js • Three.js
             </p>
           </div>
         </div>

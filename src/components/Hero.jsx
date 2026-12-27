@@ -55,7 +55,7 @@ const Hero = () => {
               Available for Freelance & Full-Time Roles
             </span>
             <span className="hidden sm:inline-flex items-center px-3 py-1 bg-white/5 border border-white/10 text-indigo-300 text-xs font-medium rounded-full">
-              Full-Stack & 3D Web
+              Full-Stack & Java
             </span>
           </motion.div>
 
@@ -65,12 +65,12 @@ const Hero = () => {
           >
             <span className="text-white">Full-Stack </span>
             <span className="bg-gradient-to-r from-indigo-400 via-blue-400 to-cyan-400 bg-clip-text text-transparent">
-              Software Developer
+              &amp; Java
             </span>
             <br />
-            <span className="text-white">& Freelance </span>
+            <span className="text-white">Software </span>
             <span className="bg-gradient-to-r from-blue-400 to-indigo-400 bg-clip-text text-transparent">
-              Web Engineer
+              Developer
             </span>
           </motion.h1>
 
@@ -78,11 +78,12 @@ const Hero = () => {
             variants={itemVariants}
             className="text-sm md:text-base text-gray-300 leading-relaxed max-w-xl"
           >
-            I build modern, scalable web applications and immersive 3D digital experiences using{" "}
-            <span className="text-indigo-300 font-semibold">React</span>,{" "}
-            <span className="text-blue-300 font-semibold">Node.js</span>,{" "}
-            <span className="text-emerald-300 font-semibold">MongoDB</span>, and{" "}
-            <span className="text-cyan-300 font-semibold">Three.js</span>. Final-year CSE student available for freelance contracts, client web solutions, and software engineering roles.
+            I am a <span className="text-white font-semibold">Full-Stack &amp; Java Developer</span> building modern, scalable web applications and immersive 3D digital experiences using{" "}
+            <span className="text-indigo-300 font-semibold">Java</span>,{" "}
+            <span className="text-blue-300 font-semibold">React</span>,{" "}
+            <span className="text-emerald-300 font-semibold">Node.js</span>,{" "}
+            <span className="text-purple-300 font-semibold">MongoDB</span>, and{" "}
+            <span className="text-cyan-300 font-semibold">Three.js</span>. Available for client projects, freelance contracts, and software engineering roles.
           </motion.p>
 
           <motion.div
@@ -127,7 +128,7 @@ const Hero = () => {
               <img
                 className="h-full w-full object-cover aspect-[3/4] transition-transform duration-700 group-hover:scale-105"
                 src={demo}
-                alt="Subrata Bag - Full-Stack Software Developer & Freelance Web Engineer"
+                alt="Subrata Bag - Full-Stack & Java Developer"
                 fetchPriority="high"
                 loading="eager"
               />
@@ -135,7 +136,7 @@ const Hero = () => {
                 <div className="text-center text-white px-4 pb-6">
                   <h2 className="text-xl font-bold mb-1">Subrata Bag</h2>
                   <p className="text-sm text-indigo-300">
-                    Full-Stack & Freelance Software Developer
+                    Full-Stack & Java Developer
                   </p>
                 </div>
               </div>
